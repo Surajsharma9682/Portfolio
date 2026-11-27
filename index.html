@@ -6,6 +6,8 @@
 <title>Suraj Sharma — Automation Engineer</title>
 <meta name="description" content="Suraj Sharma, automation engineer working with UiPath and Python. Projects, experience and certifications.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://surajsharma9682.github.io/Portfolio/">
+<meta property="og:image" content="https://surajsharma9682.github.io/Portfolio/IMG_5358.jpeg">
 <meta property="og:title" content="Suraj Sharma — Automation Engineer">
 <meta property="og:description" content="Suraj Sharma, automation engineer working with UiPath and Python. Projects, experience and certifications.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -614,6 +616,17 @@
   .prefs{display:grid;grid-template-columns:130px 1fr;gap:10px;margin-top:24px;}
   .prefs dt{font-weight:600;color:var(--accent);} .prefs dd{color:var(--text-muted);}
   @media (max-width:520px){.prefs{grid-template-columns:1fr;gap:4px;}}
+  /* final polish */
+  .nav-links a::before{content:none;}
+  .logo{font-family:var(--font-display);font-size:1.15rem;font-weight:700;}
+  .hero{padding:56px 0 64px;}
+  section:not(.hero){padding:64px 0;}
+  body::before{opacity:.2;}
+  .contact-box{border-top:5px solid var(--accent);}
+  .intro{color:var(--text-muted);max-width:56ch;}
+  .clink{overflow-wrap:anywhere;max-width:100%;}
+  .prefs{border-top:1px solid var(--border);padding-top:20px;}
+  section[id]{scroll-margin-top:68px;}
 </style>
 </head>
 <body>
@@ -621,7 +634,7 @@
 
 <header>
   <nav class="wrap">
-    <div class="logo"><span class="brackets">&lt;</span>Suraj Sharma<span class="brackets">/&gt;</span></div>
+    <div class="logo">Suraj Sharma</div>
     <ul class="nav-links" id="navLinks">
       <li><a href="#about">about</a></li>
       <li><a href="#experience">experience</a></li>
@@ -630,7 +643,7 @@
       <li><a href="#credentials">credentials</a></li>
       <li><a href="#contact">contact</a></li>
     </ul>
-    <a class="nav-cta" href="mailto:surajsharma.9682@gmail.com">say hello →</a>
+    <a class="nav-cta" href="mailto:surajsharma.9682@gmail.com">Email me</a>
     <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
     </button>
@@ -642,11 +655,10 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <div class="eyebrow"><span class="dot"></span>STATUS: OPEN TO OPPORTUNITIES</div>
+        <div class="eyebrow"><span class="dot"></span>Open to opportunities</div>
         <h1>Suraj Sharma<br>builds systems that <span>run themselves.</span></h1>
-        <div class="role">Full-Stack Automation Engineer · RPA Developer · Python Developer</div>
+        <div class="role">Automation Engineer, UiPath and Python</div>
         <p class="lede">4+ years engineering enterprise automation at Ericsson — pairing UiPath's intelligent RPA (CV, OCR, REFramework) with Python data pipelines to cut process time, kill exceptions, and keep 50+ bots running on schedule.</p>
-        <p class="lede"><strong>Looking for UiPath and Python automation roles.</strong></p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="mailto:surajsharma.9682@gmail.com">Email me</a>
           <a class="btn btn-ghost" href="#projects">View projects</a>
@@ -682,7 +694,6 @@
   <section id="about">
     <div class="wrap">
       <div class="section-head reveal">
-        <div class="eyebrow">01 — About</div>
         <h2>Where RPA meets data engineering</h2>
       </div>
       <div class="about-grid">
@@ -775,8 +786,7 @@
   <section id="experience">
     <div class="wrap">
       <div class="section-head reveal">
-        <div class="eyebrow">02 — Experience</div>
-        <h2>Process log</h2>
+        <h2>Experience</h2>
       </div>
       <div class="timeline reveal">
         <div class="tl-item">
@@ -815,7 +825,6 @@
   <section id="projects">
     <div class="wrap">
       <div class="section-head reveal">
-        <div class="eyebrow">03 — Projects</div>
         <h2>Selected builds</h2>
       </div>
       <article class="list-card case">
@@ -875,7 +884,6 @@
   <section id="skills">
     <div class="wrap">
       <div class="section-head reveal">
-        <div class="eyebrow">04 — Stack</div>
         <h2>Tools of the trade</h2>
       </div>
       <div class="skills-grid reveal">
@@ -925,7 +933,6 @@
   <section id="credentials">
     <div class="wrap">
       <div class="section-head reveal">
-        <div class="eyebrow">05 — Credentials</div>
         <h2>Certifications &amp; education</h2>
       </div>
       <p class="avail"><a href="https://www.linkedin.com/in/suraj-sharma-0578b71a8/details/certifications/" target="_blank" rel="noopener">See my certifications on LinkedIn</a></p>
@@ -975,9 +982,8 @@
   <section id="contact">
     <div class="wrap reveal">
       <div class="contact-box">
-        <div class="prompt">$ whoami --contact</div>
-        <h2>Let's automate something worth building.</h2>
-        <p style="color:var(--text-muted);max-width:56ch;">Open to full-time roles and freelance automation work — RPA architecture, Python data pipelines, or hybrid systems that need both.</p>
+        <h2>Get in touch</h2>
+        <p class="intro">I’m looking for full-time UiPath and Python automation roles. Email, call or message me on LinkedIn.</p>
         <dl class="prefs">
           <dt>Work mode</dt><dd>Remote preferred. I have worked remotely at Ericsson, and have more than 10 months of night shift experience.</dd>
           <dt>Locations</dt><dd>Noida, Gurugram, Pune, Bengaluru, Chandigarh, Bihar and elsewhere in India</dd>
@@ -1008,7 +1014,7 @@
 </main>
 
 <footer class="wrap">
-  <span>© 2026 Suraj Sharma. </span>
+  <span>© 2026 Suraj Sharma</span>
 </footer>
 
 <script>
